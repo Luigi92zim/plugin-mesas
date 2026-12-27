@@ -1,0 +1,13 @@
+{
+  "name": "Mesas",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Abre cesarop.com/mesas dentro do Owlbear Rodeo.",
+  "action": {
+    "title": "Mesas",
+    "icon": "/plugin-mesas/icon.svg",
+    "popover": "/plugin-mesas/index.html",
+    "width": 420,
+    "height": 600
+  }
+}
